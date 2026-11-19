@@ -31,20 +31,6 @@ https://github.com/user-attachments/assets/ed1f89f5-f514-4c65-8637-a70c9a190c82
 
 ## 系统架构
 
-```mermaid
-flowchart LR
-    N["车端 ELF2<br/>ROS 2 · Cartographer · Nav2"]
-    M["MQTT 与串口网关<br/>ESP32"]
-    S["底盘控制<br/>STM32 · 麦克纳姆轮"]
-    Q["遥控端 ELF2<br/>Qt 6 · WebEngine · C++"]
-    T["无人机遥测<br/>星闪串口"]
-    N <-->|速度指令与状态反馈| M
-    M <-->|UART| S
-    T --> Q
-    classDef software fill:#dbeafe,stroke:#2563eb,color:#172554
-    classDef hardware fill:#dcfce7,stroke:#15803d,color:#14532d
-    class N,Q software
-    class M,S,T hardware
-```
+![车辆控制由车端 ELF2 经 MQTT 连接 ESP32，再经 UART 连接 STM32。无人机遥测经星闪串口进入遥控端 ELF2 的 Qt 界面。](./system-architecture.png)
 
 [查看技术摘要](./technical-overview.md) · [返回个人作品集](https://github.com/Mind2Real11)
