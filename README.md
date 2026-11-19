@@ -8,9 +8,9 @@
 
 ## 比赛视频
 
-[![移动基站实车进行 Nav2 导航，点击观看完整比赛视频](./demo-cover.jpg)](./competition-demo.mp4)
+https://github.com/user-attachments/assets/ed1f89f5-f514-4c65-8637-a70c9a190c82
 
-[播放完整视频（2 分 58 秒）](./competition-demo.mp4) · [下载 MP4](https://raw.githubusercontent.com/Mind2Real11/embedded-competition-2026/main/competition-demo.mp4)
+比赛视频时长 2 分 58 秒。 [下载 MP4](https://raw.githubusercontent.com/Mind2Real11/embedded-competition-2026/main/competition-demo.mp4)
 
 | 时间 | 演示内容 |
 | --- | --- |
